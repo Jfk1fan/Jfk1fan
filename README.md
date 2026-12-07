@@ -78,6 +78,12 @@ https://github.com/user-attachments/assets/82522928-146d-4a2e-8bc8-860dc7e431ae
 
 Why does my animation look like a filler uehuehuhuhuh 
 
+
+
+https://github.com/user-attachments/assets/378a8751-2d98-4cee-93c6-41f7eac88e8e
+
+Hi. Filler. 
+
 <img width="658" height="488" alt="1000057336" src="https://github.com/user-attachments/assets/58cda45a-6009-4507-9749-b850b076a559" />
 
 <img width="99" height="56" alt="1000057300" src="https://github.com/user-attachments/assets/6f7d221e-199d-42f3-8a70-6d5c8250583b" />
