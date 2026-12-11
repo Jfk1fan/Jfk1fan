@@ -16,6 +16,8 @@ Stupid idiotic things that I promised to share
 
 I am probably not John F Kennedy reincarnated. Or maybe I am John F Kennedy reincarnated hmmm. Ok goodbye have a great day I'm gonna take some shut eye
 
+[![Hits](https://hits.sh/github.com/Jfk1fan.svg?label=Candidates&color=884040&labelColor=dfd4c7)](https://hits.sh/github.com/Jfk1fan/)
+
 <img width="1000" height="1000" alt="1000052775" src="https://github.com/user-attachments/assets/6884ae55-f5d6-4798-ad95-e1b60210001a" />
 
 <img width="704" height="600" alt="1000055149" src="https://github.com/user-attachments/assets/029f2a14-f629-44ca-b8e9-5410b85958b5" />
