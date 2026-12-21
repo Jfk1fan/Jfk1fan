@@ -94,7 +94,8 @@ https://github.com/user-attachments/assets/f615ac45-aecc-4a7b-9fd9-5e1bac987b5c
 
 https://github.com/user-attachments/assets/a22db9f3-c8ad-4ff5-ac2f-cd16ead44894
 
-
+History au OK.. OK.. 
+Half of the designs are placeholders ok... 
 
 <img width="658" height="488" alt="1000057336" src="https://github.com/user-attachments/assets/58cda45a-6009-4507-9749-b850b076a559" />
 
